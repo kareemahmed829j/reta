@@ -1,0 +1,113 @@
+/* Reset بسيط */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* body */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #a8edea, #fed6e3);
+}
+
+/* الكارت */
+.card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    max-width: 300px;
+    width: 90%;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+/* المحتوى */
+.card-content {
+    margin-bottom: 20px;
+}
+
+/* input */
+#nameInput {
+    width: 80%;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: 2px solid #ff9a9e;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.3s ease;
+}
+
+#nameInput:focus {
+    border-color: #fad0c4;
+}
+
+/* الاسم */
+.name {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* الجملة */
+.message {
+    font-size: 1.2rem;
+    color: rgb(70, 4, 252);
+    line-height: 1.4;
+}
+.paymss{
+        font-size: 1.2rem;
+    color: rgb(252, 194, 4);
+    line-height: 1.4;
+}
+/* الصورة */
+.image-container {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #ff9a9e;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ريسبونسف */
+@media (max-width: 400px) {
+    .card {
+        padding: 15px;
+    }
+
+    #nameInput {
+        width: 90%;
+        font-size: 0.9rem;
+    }
+
+    .name {
+        font-size: 1.2rem;
+    }
+
+    .message {
+        font-size: 0.9rem;
+    }
+
+    .image-container {
+        width: 100px;
+        height: 100px;
+    }
+}
